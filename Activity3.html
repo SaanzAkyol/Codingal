@@ -1,27 +1,51 @@
-<html>
-    <head>
-        <title>Table</title>
-    </head>
-</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @keyframes shadow {
+            0% {text-shadow: 2px 2px 2px green;}
+            50% {text-shadow: 2px 2px 2px red}
+            100% {text-shadow: 2px 2px 2px blue}
+        }
+        h1 {
+            text-decoration: overline;
+            text-transform: capitalize;
+            animation-name: shadow;
+            animation-duration: 3s;
+            animation-iteration-count: infinite;
+        }
+        h2 {
+            text-decoration: line-through;
+            text-transform: uppercase;
+            box-shadow: 2px 2px 2px purple;
+        }
+        h3 {
+             text-decoration:overline underline ;
+             text-transform:lowercase ;
+        }
+        button {
+            height: 50px;
+            width: 70px;
+            background-color: darkslategray;
+            color: aquamarine;
+            border: 2px solid black;
+            
+        }
+        button:hover {
+            background-color: indianred;
+            color: deeppink;
+        }
+    </style>
+</head>
 <body>
-    <a href="https://www.amazon.com">amazon</a>
-<table border="20px" bgcolor="green">
-    <tr>
-        <th>Name</th>
-                <th>School</th>
-                <th>Address</th>
-            </tr>
-            <tr>
-                <td>Saanya</td>
-                <td>Doha Academy</td>
-                <td>Mauritius</td>
-
-            </tr>
-            <tr>
-                <td>ABC</td>
-                <td>bcd</td>
-                <td>cde</td>
-            </tr>
-        </table>
-    </body>
+    <h1>codingal</h1>
+    <h2>codingal</h2>
+    <h3>codingal</h3>
+    <h4>codingal</h4>
+    <button>Login</button>
+    <hr>
+</body>
 </html>
